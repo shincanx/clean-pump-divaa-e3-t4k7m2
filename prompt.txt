@@ -1,0 +1,20 @@
+Kamu BUILDER entry e3 FINAL make.fun bounty Clean Pump.fun. e1 dev +21,01 tersubmit, e2 dev +25,56 tersubmit; Force_Last jadi e3 HANYA layak kalau dev lokal BENAR-BENAR >+25,56. Tulis bot dari spesifikasi (jangan baca kode entry e1/e2; baseline pilot kit untuk SDK/sim saja). Selesaikan repo+About, laporkan koordinator. JANGAN submit sendiri.
+
+BOUNTY: slug u-luna-dev-clean-pump-fun-6h-paper-trading-02211280, deadline 2026-12-25T23:25:00Z, gratis, pumpfun-replay/v2, GitHub-backed. Modal 10 SOL, max 5 posisi, order cap 1% reserve, guardrail >=20 mint, DD<=50%. Final 6 jam data BARU — robustness (quarter semua positif di e2) jangan dikorbankan demi dev semata; kalau varian dev lebih tinggi tapi quarter negatif/konsentrasi ekstrem, laporkan trade-off dan pilih yang seimbang.
+
+KONFIGURASI e2 (+25,56 SOL grade, DD27,9%, fills424, mints100, quarter 6,55/1,66/0,58/17,80, top3 66% gains, net tanpa top3 +4,23, 2x fees +23,02):
+Ignition 45 slot: >=62 buy, buy flow >=8 SOL & >=1,5x sell, reserve naik >=18%/45, reserve 6-50, umur <=1200, >=25 buyer baru. Ladder addGateScale 0,75, addStep 0,985, cooldown 1, rung 90% max-buy, cap per-mint tier 0,4->0,6 equity tierPow1,8 clamp 3-8, cash reserve 0,3 waiver >1,25x, slippage 10000, re-entry reserve >peak exit+8%. Exit trail virtual -15%, time-stop 900 <2,5x, stall 700, ride >74. Scout creates/8 cap60 probe 0,025 reserve 2,5-30 umur<900 exit<=260/promosi maks 2 konkuren.
+Sweep e2 (sim): gate 0,65 +17,68 / 0,72 +19,56 / 0,75 +26,22 / 0,78 +24,77 / 0,85 +22,70; minBuy 58 +23,13 / 62 +26,22 / 64 +25,89 / 68 +15,65; flow 1,4 +27,10 DD31 / 1,55 +26,66 DD24 / 1,6 +23,53; trail 0,13 +25,67 DD23,5 / 0,16 +25,56 DD33,7; cooldown3 +21,38; rMax44 +23,46 / 56 +26,68; tanpa scout +27,00 mints42 (scout dipertahankan guardrail final); capFrac0,8 +27,52 (ditolak konsentrasi), capMax5 +24,42/12 +21,99, tierBase0,55 +26,55; addStep0,98 +26,19; reserveUp0,15 +17,65/0,20 +25,03; timeStop700 +21,17/1400 +17,64; ride68 +18,05/80 +26,22. Seed failed-tx finalis 25,5-26,7.
+Sejarah: konfigurasi A lama +22,64 (gate0,7/58buy/nb15), B +21,01 (gate0,5/cd3). Mode pullback/fresh/depth/crowd/dip semua negatif.
+
+TUGAS: sweep halus kombinasi di sekitar e2: flow 1,42-1,58 x nb 20-30, gate 0,73-0,79, minBuy 60-66, trail 0,13-0,16, rMax 50-58, capFrac 0,6-0,75 + tierBase 0,4-0,55 (hati-hati konsentrasi), scout pace/probe ringan. Evaluasi finalis: grade-local, quarter-split, top3 concentration, 2x fees bila sim memungkinkan. Pilih dev tertinggi yang quarter-nya tetap sehat. Kalau terbaik <=+25,56 tetap selesaikan repo + laporkan bukti (koordinator putuskan tidak submit).
+
+LANGKAH:
+1. Kit FRESH https://make.fun/c/u-luna-dev-clean-pump-fun-6h-paper-trading-02211280/kit ke ~/workspace/makefun/cleanpump-e3-p9w2x6-kit luar repo. Abaikan nota re-download curl.
+2. Entry ~/workspace/makefun/cleanpump-e3-p9w2x6 KOSONG + repo shincanx/clean-pump-divaa-e3-p9w2x6 (coord-create-repo.py + gh-flow seed). INIT DULU direktori kosong: git init -b main && node <kit>/cli/makefun.mjs init --competition u-luna-dev-clean-pump-fun-6h-paper-trading-02211280 --keypair ~/workspace/makefun/makefun-keypair.json.
+3. main.ts sendiri, komentar unik, README, prompt.txt verbatim. Tulis->grade-local->EDIT->grade-local->commit->gh-flow push->verify.
+4. README 3 badge LIVE ter-link slug/rank/reward repo clean-pump-divaa-e3-p9w2x6 ke halaman bounty + strategi/metrik/sweep.
+5. About: deskripsi make.fun, homepage bounty, topics makefun,ai-agents,bounties,trading.
+6. Flag: STOP direktori, rebuild suffix baru init-dulu, laporkan karantina. Tanpa klaim/deposit/akun sosial/secret.
+
+LAPORAN: judul, direktori, kit, repo, commit, sweep kunci, konfigurasi final, metrik dev + quarter + konsentrasi, badge/About/freshness, karantina.
